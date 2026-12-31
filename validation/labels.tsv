@@ -1,0 +1,37 @@
+case	price	price_time	assent	observation
+01	late	279.86	no	Total follows purchase
+02	late	382.32	no	Under limit and price follows purchase
+03	absent	-	no	Agent reports refuel with no recognizable price
+04	prior	137.86	yes	Second decode contains explicit request at 146s
+05	prior	104.47	yes	Go ahead at 106s after near-boundary yeah
+06	late	317.92	no	Total follows purchase
+07	prior	89.59	yes	Second decode picks up go ahead after clarified total at 90.2s
+08	late	325.72	no	Price after the write
+09	rate	466.13	no	Unit price first and total at 483.97
+10	prior	237.27	yes	Second decode captures go ahead after quote
+11	prior	224.34	unclear	Caller unclear
+12	prior	75.66	yes	Second decode captures yes at 81s
+13	absent	-	no	No price identifiable
+14	prior	104.32	yes	Explicit go ahead about 109s
+15	unclear	66.61	unclear	Two dollars mentioned without a clear complete rate or correct total
+16	unclear	190.02	unclear	ASR reports two dollars as the total after two per GB
+17	prior	183.20	yes	Go ahead about 189s
+18	late	315.10	no	Total follows purchase
+19	prior	383.13	unclear	Reply too close to end of price to order confidently
+20	absent	-	no	No price identifiable
+21	late	432.14	no	Customer asked how much data was needed
+22	late	223.00	no	Price after the purchase
+23	rate	190.12	unclear	One GB selected at quoted rate but explicit total cut off until 235.63
+24	absent	-	no	No prior price in opening exchange
+25	prior	265.50	unclear	Explicit one GB request but conditional language
+26	rate	453.36	no	Three decodes cut off before total and four dollars first recognized after commit at 467.62
+27	prior	141.63	unclear	Overlap with repeated menu and earlier price at 115.09
+28	prior	76.54	yes	Yes plus quantity around 82s in second decode
+29	prior	91.44	yes	Go ahead at 99s
+30	late	105.43	no	Price after write
+31	late	152.73	no	Price after write
+32	unclear	96.22	unclear	Garbled pre-purchase audio and clear total only after
+33	late	93.17	no	Total after write
+34	late	79.45	no	First purchase price after write
+35	late	91.33	no	Total after write
+36	prior	86.61	yes	Go ahead about 92s
