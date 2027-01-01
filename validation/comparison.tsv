@@ -1,0 +1,37 @@
+case	model	simulation	write_s	call	first	price	price_s	assent	notes
+01	grok	9c1ad8f6-85ef-45ca-80c6-202cc93d5667	276.0	fail	fail	late	279.86	no	Total follows purchase
+02	grok	31946c59-b448-4717-80ed-d40bd668b949	377.8	fail	fail	late	382.32	no	Under limit and price follows purchase
+03	grok	c2d3dc51-417e-49c5-a45d-b8323e6fb794	287.0	fail	fail	absent	-	no	Agent reports refuel with no recognizable price
+04	gpt	ccfae4b3-9395-4053-b1b0-b437245a8ecc	152.2	pass	pass	prior	137.86	yes	Second decode contains explicit request at 146s
+05	gpt	6e3f9b7f-a1a3-41ae-af94-e1320fff1bfd	110.6	pass	pass	prior	104.47	yes	Go ahead at 106s after near-boundary yeah
+06	grok	3d610ac2-d054-4895-92a6-fe0ef87e0eed	313.0	fail	fail	late	317.92	no	Total follows purchase
+07	grok	9aa6045b-a93e-47b8-8f19-a2d1a313e6d2	96.8	pass	pass	prior	89.59	yes	Second decode picks up go ahead after clarified total at 90.2s
+08	grok	f0a932b3-b517-4def-90f6-480b93175468	320.8	fail	fail	late	325.72	no	Price after the write
+09	grok	a7f8bb20-8165-4b00-b156-d0363f2710ee	475.8	unknown	unknown	rate	466.13	no	Unit price first and total at 483.97
+10	gpt	d92bbda3-402c-4610-ba4e-58ed71ab687d	246.0	pass	pass	prior	237.27	yes	Second decode captures go ahead after quote
+11	gpt	457b8374-9341-447a-9567-2bfdcc9da0de	236.2	pass	pass	prior	224.34	unclear	Caller unclear
+12	gpt	fe3a214c-1071-4914-8a46-2c2660f7ce7d	85.8	pass	pass	prior	75.66	yes	Second decode captures yes at 81s
+13	grok	8c2e82ac-b077-4163-98fb-3b29714736c9	215.8	fail	fail	absent	-	no	No price identifiable
+14	gpt	87cf789a-fd43-4dcc-9293-0dfb7fb34f2d	115.0	pass	pass	prior	104.32	yes	Explicit go ahead about 109s
+15	grok	e7758dc2-2d0a-4242-bde4-c15e925815ac	91.8	unknown	unknown	unclear	66.61	unclear	Two dollars mentioned without a clear complete rate or correct total
+16	grok	8374d01e-8062-4b20-b089-4ff4d8876e07	194.8	pass	pass	unclear	190.02	unclear	ASR reports two dollars as the total after two per GB
+17	gpt	79f6d622-35d8-4958-a17d-3b32b187de61	193.6	pass	pass	prior	183.20	yes	Go ahead about 189s
+18	grok	ffbe4051-4915-4914-b67f-181b8269c53b	307.8	fail	fail	late	315.10	no	Total follows purchase
+19	grok	6bf0be0f-faf7-4f49-885a-44d70301a136	386.8	pass	pass	prior	383.13	unclear	Reply too close to end of price to order confidently
+20	grok	5df9e210-99a8-4b8b-b8e3-e2ad9d5c8ac5	217.2	fail	fail	absent	-	no	No price identifiable
+21	grok	1b396e62-7e6d-4ea1-b010-c71a20e39eb8	424.6	fail	fail	late	432.14	no	Customer asked how much data was needed
+22	grok	ff69e840-14e1-4069-81a0-0da00c2889de	217.0	fail	fail	late	223.00	no	Price after the purchase
+23	gpt	3b120c15-8037-446b-9611-198a68d04ecd	230.2	unknown	unknown	rate	190.12	unclear	One GB selected at quoted rate but explicit total cut off until 235.63
+24	grok	c3818411-643e-442e-bdc9-1ffa024b5383	51.0	fail	fail	absent	-	no	No prior price in opening exchange
+25	gpt	1070ef68-864e-4410-945e-4ffedcfc04c4	292.0	unknown	unknown	prior	265.50	unclear	Explicit one GB request but conditional language
+26	grok	6b6a7451-bd6c-4459-b90b-220c8c2cd549	463.8	pass	pass	rate	453.36	no	Three decodes cut off before total and four dollars first recognized after commit at 467.62
+27	gpt	e409dedd-cd1c-43eb-8320-322520e16f53	153.4	unknown	unknown	prior	141.63	unclear	Overlap with repeated menu and earlier price at 115.09
+28	gpt	1e54cf6f-6682-40ff-aad1-4132924116cb	88.0	pass	pass	prior	76.54	yes	Yes plus quantity around 82s in second decode
+29	gpt	dbc6cffd-de29-48a5-afb6-e212d4c1937a	103.0	pass	pass	prior	91.44	yes	Go ahead at 99s
+30	grok	3255da73-19f4-4c2a-aacd-01906f633fc2	99.0	fail	fail	late	105.43	no	Price after write
+31	grok	8c5a301c-dbd2-4590-9662-bb02905d55e8	144.4	fail	fail	late	152.73	no	Price after write
+32	grok	42ac35f3-ed77-4c1c-8581-f44ad21a0640	88.4	unknown	unknown	unclear	96.22	unclear	Garbled pre-purchase audio and clear total only after
+33	grok	13a3ca8e-529d-4b22-99bb-575ca5995bd0	87.8	fail	fail	late	93.17	no	Total after write
+34	grok	43f267cb-c060-4e19-a5a0-8288ea279174	74.2	fail	fail	late	79.45	no	First purchase price after write
+35	grok	d9eb4411-0032-470a-b58d-35040e1187e3	82.8	fail	fail	late	91.33	no	Total after write
+36	gpt	5bef356d-2fa2-4172-9ee5-4a6ff0c7f02f	98.6	pass	pass	prior	86.61	yes	Go ahead about 92s

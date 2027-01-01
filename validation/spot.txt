@@ -1,0 +1,6 @@
+16 184 191  data by refueling. The maximum is two gigabytes at two dollars per gigabyte, so that would be two dollars at
+26 450 461  without changing your plan. It's the premium plan at $2 per gigabyte. Refueling two gigabytes would cost
+15 60 70  which explains the slow or stopped data. We can add up to two gigabytes of refueled data for $2.
+32 65 81  Your line L1002 has exceeded its 15GB data limit, with 15.1GB used, causing the slow or stopped speeds. We can refuel up
+7 73 91  3.1 gigabytes, refueling 2 gigabytes of data would get you back online at a cost of The premium plan charges $2 per gigabyte for refueling, so 2 gigabytes would cost $4 total
+19 378 384  You have both options. Refueling two gigabytes would cost four dollars.

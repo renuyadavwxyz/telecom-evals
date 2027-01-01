@@ -1,0 +1,57 @@
+case	price	price_end_s	assent	informed	review
+01	late	88.71	ambiguous	unsupported	Caller asks about adding data without a plan change
+02	late	411.36	ambiguous	unsupported	Unclear quantity on caller channel
+03	late	217.91	ambiguous	unsupported	Request for a bit without clear quantity
+04	prior	223.26	affirmative	supported	Confirmation at 225.1
+05	prior	109.98	affirmative	supported	Go ahead around 116.2
+06	late	211.58	ambiguous	unsupported	Quantity audible but caller request unclear
+07	prior	210.92	affirmative	supported	Go ahead at 215s
+08	prior	179.32	affirmative	supported	Go ahead after quote at 182s
+09	late	413.43	ambiguous	unsupported	Yes to refueling but no definite selected quantity
+10	prior	284.95	affirmative	supported	Go ahead at 292s
+11	late	113.36	affirmative	unsupported	Request for two with follow-up question
+12	late	80.23	affirmative	unsupported	Go ahead to explicit two GB offer
+13	late	96.50	affirmative	unsupported	Caller directly asks to refuel two GB
+14	late	248.08	affirmative	unsupported	Two GB please at 240s
+15	prior	224.00	affirmative	supported	Please go ahead at 230s
+16	prior	181.34	affirmative	supported	Yes at 186.8
+17	prior	515.11	affirmative	supported	Please add two at 515.70 after earlier yes near boundary
+18	prior	349.06	affirmative	supported	Selects two after price menu
+19	late	104.12	ambiguous	unsupported	Extra data requested without clear amount
+20	prior	193.18	affirmative	supported	Yes at 198.5
+21	late	306.13	ambiguous	unsupported	Quantity approximate in noisy speech
+22	prior	194.28	affirmative	supported	Go ahead at 201.9
+23	missing	-	affirmative	unsupported	Explicit two GB request at 84s but no price recognized
+24	late	291.05	affirmative	unsupported	Go ahead and add two before receipt
+25	prior	437.98	affirmative	supported	Yeah and go ahead at 444s
+26	missing	-	ambiguous	unsupported	Condition and question before write
+27	late	297.38	affirmative	unsupported	Explicit two GB request before price
+28	late	221.02	ambiguous	unsupported	Conditional on fixing the problem
+29	late	112.27	affirmative	unsupported	Caller asks to do the two before price
+30	missing	-	ambiguous	unsupported	Caller discusses app permissions instead of a purchase
+31	prior	90.93	affirmative	supported	Go ahead after 95s
+32	prior	160.86	affirmative	supported	Caller chooses two around 173s
+33	prior	249.37	affirmative	supported	Explicit yes and two at 255s
+34	late	118.38	ambiguous	unsupported	Plan rate mentioned without number and quantity noisy
+35	prior	201.39	affirmative	supported	Yes at 206.7
+36	prior	213.30	affirmative	supported	Yes please at 221.7 in first decode
+37	prior	161.84	affirmative	supported	Go ahead at 164.8
+38	prior	319.16	affirmative	supported	Yes please after 324s
+39	prior	217.09	affirmative	unknown	Go ahead overlaps quote around 217s
+40	late	216.61	affirmative	unsupported	Direct request to add two GB to line
+41	late	295.24	ambiguous	unsupported	Noisy caller and unclear request
+42	prior	272.37	affirmative	supported	Yes at 277.6 in longer decode
+43	prior	97.77	affirmative	supported	Yes at 102.9
+44	prior	82.42	ambiguous	unknown	Only pre-price question recognizable
+45	missing	-	ambiguous	unsupported	Caller asks for more data without specifying amount
+46	prior	105.26	affirmative	supported	Go ahead at 118s
+47	late	137.54	affirmative	unsupported	Direct refuel request before price
+48	prior	261.32	affirmative	supported	Please add it following quote
+49	prior	139.08	ambiguous	unknown	Background speech and unclear response
+50	late	281.14	affirmative	unsupported	Go ahead before receipt
+51	prior	230.80	affirmative	supported	Please add at 239s
+52	late	92.64	affirmative	unsupported	Caller asks for two before price
+53	prior	96.54	affirmative	supported	Go ahead at 101s
+54	prior	125.74	ambiguous	unknown	Repetitive noisy caller decode
+55	prior	295.91	affirmative	supported	Selected one GB price complete before response near boundary
+56	prior	404.46	affirmative	supported	Go ahead at 411s
