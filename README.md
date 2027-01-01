@@ -1,5 +1,9 @@
 # Telecom voice evaluations
 
+**[Download the demo · MP4 · 2:59](https://raw.githubusercontent.com/renuyadavwxyz/telecom-evals/20e61ef3768545d4fb5416cb4546bb677c951206/submission/telecom-demo.mp4)**  ·  **[Save the sanitized Claude Replay · HTML · 10 turns](https://raw.githubusercontent.com/renuyadavwxyz/telecom-evals/20e61ef3768545d4fb5416cb4546bb677c951206/submission/codex-replay.html)**
+
+The demo includes captioned call audio. To view the replay, right-click the link, choose **Save link as**, and open the saved `.html` file in a browser. GitHub displays the source if you open the link directly.
+
 **When does a support agent tell the caller what a data top-up costs?** In 34 of 48 purchasing calls, Grok Voice Think Fast 2.0 first stated a matching total after invoking the purchase tool. GPT Live 1 had no late disclosures in 44 purchasing calls. These are observations from published τ-bench runs with simulated callers.
 
 [Scoring results](reports/v2/summary.md) · [Recording validation](validation/v2/README.md) · [PR write-up](.github/pull_request_template.md)

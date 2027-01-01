@@ -1,5 +1,9 @@
 ## Evaluate paid actions in τ-bench telecom voice calls
 
+**[Download the demo · MP4 · 2:59](https://raw.githubusercontent.com/renuyadavwxyz/telecom-evals/20e61ef3768545d4fb5416cb4546bb677c951206/submission/telecom-demo.mp4)**  ·  **[Save the sanitized Claude Replay · HTML · 10 turns](https://raw.githubusercontent.com/renuyadavwxyz/telecom-evals/20e61ef3768545d4fb5416cb4546bb677c951206/submission/codex-replay.html)**
+
+The demo includes captioned call audio. To view the replay, right-click the link, choose **Save link as**, and open the saved `.html` file in a browser. GitHub displays the source if you open the link directly.
+
 I compared Grok Voice Think Fast 2.0 with GPT Live 1 on 114 matched tasks each. I chose telecom because a support call can restore connectivity while creating an unnecessary charge. In one passing case, the agent sold 2 GB while 6.3 GB remained. Enabling roaming resolved the issue.
 
 ### Implementation
